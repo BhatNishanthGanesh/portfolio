@@ -82,8 +82,8 @@ export default function Home() {
                 <div className="w-full relative flex gap-4 justify-center md:justify-start">
                   {contentLoaded ? (
                     <motion.a
-                      href="/BNG_LATEST_RESUME.pdf"
-                      download="BNG_LATEST_RESUME.pdf"
+                      href="/Nishanth_Bhat_Resume.pdf"
+                      download="Nishanth_Bhat_Resume.pdf"
                       whileHover={{ scale: 1.0 }}
                       whileTap={{ scale: 0.9 }}
                       className="flex bg-gradient-to-r from-violet-600 to-indigo-600 text-white font-medium rounded hover:opacity-90 transition-opacity items-center px-2 py-1 bg-indigo-500 w-fit shadow-[3px_3px_0px_white] hover:shadow-none hover:translate-x-[3px] hover:translate-y-[3px]"
